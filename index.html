@@ -1,0 +1,1852 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#111315">
+  <meta name="description" content="집의 수명은, 결국 선 하나에서 갈린다. 실내 실리콘 코킹 전문 한끗 (서울·경기·인천·충남 | 상담 09:00~20:00)">
+  <title>한끗 · 실리콘 코킹</title>
+  <link rel="canonical" href="https://hankkeut-official.github.io/hankkeut-official/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="한끗 · 실리콘 코킹">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://hankkeut-official.github.io/hankkeut-official/">
+  <meta property="og:title" content="한끗 · 실리콘 코킹">
+  <meta property="og:description" content="집의 수명은, 결국 선 하나에서 갈린다.">
+  <meta property="og:image" content="https://hankkeut-official.github.io/hankkeut-official/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="한끗 HANKKEUT SILICONE CAULKING 로고">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="한끗 · 실리콘 코킹">
+  <meta name="twitter:description" content="집의 수명은, 결국 선 하나에서 갈린다.">
+  <meta name="twitter:image" content="https://hankkeut-official.github.io/hankkeut-official/og-banner.png">
+  <style>
+    /*
+      What this page is: a matte obsidian studio wall (hero, chrome) above a cool off-white
+      spec sheet (reading surface), with one brushed-steel silicone bead as the signature line.
+      Candidates considered:
+        1. A white architectural spec sheet pinned to an obsidian studio wall — hairline rules,
+           numbered sections, exact type.
+        2. The silicone bead itself — one continuous brushed-steel line running down the page.
+        3. A tiled bathroom wall with crisp grout lines.
+      Selected: 1, with 2 as the small steel bead mark in the hero and section numbers.
+      Ground: #F6F6F5 · Wall/chrome: #111315 · Steel: #8E959C · Slate: #4B525A.
+    */
+    :root {
+      --obsidian: #111315;
+      --obsidian-soft: #1B1E22;
+      --obsidian-line: #2B2F34;
+      --steel: #8E959C;
+      --steel-light: #C2C8CE;
+      --slate: #4B525A;
+      --paper: #F6F6F5;
+      --surface: #FFFFFF;
+      --surface-soft: #FAFAFA;
+      --ink: #111315;
+      --ink-muted: #565D66;
+      --line: #E0E3E6;
+      --line-strong: #CCD1D6;
+      --ok-bg: #EEF3F0;
+      --ok-ink: #1F5B40;
+      --ok-line: #C5D9CE;
+      --closed-bg: #EFF0F1;
+      --closed-ink: #5F666E;
+      --holiday-bg: #FBF1EF;
+      --holiday-line: #EDCCC7;
+      --holiday-ink: #A4372B;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 10px 30px rgba(17, 19, 21, 0.05);
+      --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      --font-display: 'Hahmlet', 'Pretendard', serif;
+      --font-num: 'Barlow Condensed', 'Pretendard', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: calc(108px + env(safe-area-inset-bottom));
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--slate);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* ---------- Top bar ---------- */
+    .topbar {
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-bottom: 1px solid var(--obsidian-line);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      padding-top: env(safe-area-inset-top);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      height: 56px;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+      min-width: 0;
+    }
+
+    .brand-ko {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 14px;
+      background: rgba(194, 200, 206, 0.45);
+      flex-shrink: 0;
+    }
+
+    .brand-latin {
+      font-family: var(--font-num);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: var(--steel-light);
+      line-height: 1;
+      padding-top: 1px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 0 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(194, 200, 206, 0.32);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #E6E9EC;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--steel);
+      flex-shrink: 0;
+    }
+
+    .status-pill.is-open .status-dot {
+      background: #7BD3A3;
+      box-shadow: 0 0 0 3px rgba(123, 211, 163, 0.18);
+    }
+
+    /* ---------- Quick nav ---------- */
+    .quick-nav {
+      background: var(--obsidian-soft);
+      border-bottom: 1px solid var(--obsidian-line);
+    }
+
+    .quick-nav-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      padding: 6px 10px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .quick-nav a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 44px;
+      padding: 4px 6px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #E7E9ED;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      transition: background 0.16s, color 0.16s;
+    }
+
+    .quick-nav a:active,
+    .quick-nav a.is-active {
+      background: rgba(142, 149, 156, 0.22);
+      color: #FFFFFF;
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      background: linear-gradient(180deg, #111315 0%, #1B1E22 100%);
+      color: #FFFFFF;
+      padding: 28px 0 36px;
+      border-bottom: 1px solid var(--obsidian-line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+      justify-items: center;
+    }
+
+    .logo-card {
+      background: #FFFFFF;
+      border-radius: 22px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(142, 149, 156, 0.45);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+      max-width: 340px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .logo-card img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .hero-copy {
+      text-align: center;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(27px, 7.4vw, 40px);
+      line-height: 1.28;
+      margin: 0 0 12px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: #C9D0D7;
+      margin: 0 0 22px;
+      line-height: 1.65;
+    }
+
+    .hero-sub strong {
+      display: block;
+      color: #FFFFFF;
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 4px;
+    }
+
+    .cta-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 54px;
+      padding: 0 16px;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 15.5px;
+      letter-spacing: -0.01em;
+      border: 1.5px solid transparent;
+      transition: transform 0.12s, background 0.16s, border-color 0.16s;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-light {
+      background: #F6F6F5;
+      color: #111315;
+    }
+
+    .btn-light:active {
+      background: #E2E5E8;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.05);
+      color: #FFFFFF;
+      border-color: rgba(194, 200, 206, 0.55);
+    }
+
+    .btn-outline:active {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .btn-dark {
+      background: var(--obsidian);
+      color: #FFFFFF;
+    }
+
+    .btn-dark:active {
+      background: #262A2F;
+    }
+
+    .btn-ghost {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .btn-ghost:active {
+      background: #F1F2F3;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 22px;
+      max-width: 460px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .trust-item {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 11px 6px;
+      text-align: center;
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 14.5px;
+      color: #EEF1F3;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .trust-item span {
+      display: block;
+      font-size: 12px;
+      color: #AEB6BE;
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    .bead {
+      display: block;
+      width: 56px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--steel);
+      margin: 24px auto 0;
+    }
+
+    /* ---------- Sections ---------- */
+    .section {
+      padding: 30px 0 0;
+      scroll-margin-top: 124px;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.25s, box-shadow 0.25s;
+      min-width: 0;
+    }
+
+    .section-card.is-highlighted {
+      border-color: var(--slate);
+      box-shadow: 0 0 0 3px rgba(75, 82, 90, 0.16), var(--shadow);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      margin: 0;
+      color: var(--obsidian);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .sec-no {
+      font-family: var(--font-num);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--steel);
+      line-height: 1;
+    }
+
+    .section-desc {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    /* ---------- Scope note ---------- */
+    .scope-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .scope-note .scope-mark {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--steel-light);
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .scope-note p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #D5DAE0;
+    }
+
+    .scope-note strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    /* ---------- Services ---------- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .service-item {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 17px 16px;
+      background: var(--surface-soft);
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .service-num {
+      font-family: var(--font-num);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--slate);
+      line-height: 1;
+      padding-top: 1px;
+      letter-spacing: 0.02em;
+    }
+
+    .service-item h3 {
+      margin: 0 0 5px;
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      line-height: 1.35;
+    }
+
+    .service-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.58;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 11px;
+    }
+
+    .tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: #EBEDEF;
+      color: #3F464E;
+      line-height: 1.3;
+    }
+
+    /* ---------- Calendar ---------- */
+    .cal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .cal-month {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--obsidian);
+      letter-spacing: -0.02em;
+    }
+
+    .cal-nav-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 19px;
+      color: var(--obsidian);
+    }
+
+    .cal-nav-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .cal-weekdays,
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+
+    .cal-weekdays div {
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      padding: 4px 0 6px;
+    }
+
+    .cal-day {
+      min-height: 64px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 6px 2px;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.1;
+      transition: border-color 0.15s, background 0.15s, transform 0.1s;
+      min-width: 0;
+    }
+
+    .cal-day .status {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .cal-day.is-empty {
+      border-color: transparent;
+      background: transparent;
+      pointer-events: none;
+    }
+
+    .cal-day.is-available {
+      background: var(--ok-bg);
+      border-color: var(--ok-line);
+      color: var(--obsidian);
+    }
+
+    .cal-day.is-available .status {
+      color: var(--ok-ink);
+    }
+
+    .cal-day.is-available:active {
+      transform: scale(0.95);
+    }
+
+    .cal-day.is-closed {
+      background: var(--closed-bg);
+      border-color: transparent;
+      color: var(--closed-ink);
+      cursor: not-allowed;
+    }
+
+    .cal-day.is-closed .status {
+      color: var(--closed-ink);
+      font-weight: 600;
+    }
+
+    .cal-day.is-holiday {
+      background: var(--holiday-bg);
+      border-color: var(--holiday-line);
+      color: var(--holiday-ink);
+      cursor: not-allowed;
+    }
+
+    .cal-day.is-holiday .status {
+      color: var(--holiday-ink);
+      font-size: 11px;
+    }
+
+    .cal-day.is-selected {
+      background: var(--obsidian);
+      border-color: var(--obsidian);
+      color: #FFFFFF;
+      box-shadow: 0 0 0 2px var(--steel);
+    }
+
+    .cal-day.is-selected .status {
+      color: var(--steel-light);
+    }
+
+    .cal-note {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin: 12px 0 0;
+      line-height: 1.55;
+    }
+
+    .selected-bar {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: #F1F3F4;
+      border: 1px solid var(--line-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .selected-bar p {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--obsidian);
+      line-height: 1.4;
+    }
+
+    /* ---------- Reviews ---------- */
+    .reviews-wrap {
+      min-width: 0;
+    }
+
+    .review-event-box {
+      background: #F1F3F4;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .review-event-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .review-event-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--obsidian);
+      letter-spacing: -0.01em;
+    }
+
+    .review-event-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--slate);
+      padding: 4px 10px;
+      border-radius: 999px;
+      line-height: 1.3;
+    }
+
+    .review-event-list {
+      margin: 2px 0 0;
+      padding-left: 17px;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink-muted);
+    }
+
+    .review-event-list strong {
+      color: var(--obsidian);
+      font-weight: 700;
+    }
+
+    .review-event-note {
+      font-size: 12.5px;
+      color: var(--slate);
+      margin: 2px 0 0;
+      line-height: 1.5;
+    }
+
+    .reviews-strip {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+      -webkit-overflow-scrolling: touch;
+      min-width: 0;
+    }
+
+    .review-card {
+      flex: 0 0 84%;
+      max-width: 320px;
+      scroll-snap-align: start;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--surface-soft);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+      line-height: 1.6;
+      font-weight: 500;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .review-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .review-region {
+      font-weight: 700;
+      color: #333A42;
+      background: #E9ECEF;
+      padding: 4px 9px;
+      border-radius: 6px;
+      line-height: 1.3;
+    }
+
+    .review-empty {
+      flex: 1 0 100%;
+      border: 1px dashed var(--line-strong);
+      border-radius: var(--radius-md);
+      padding: 24px 16px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+      line-height: 1.65;
+      background: var(--surface-soft);
+    }
+
+    .review-actions {
+      margin-top: 12px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* ---------- Contact ---------- */
+    .steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 8px;
+      align-items: start;
+      padding: 12px 14px;
+      background: #F7F8F8;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .step-no {
+      font-family: var(--font-num);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--steel);
+      line-height: 1;
+      padding-top: 1px;
+    }
+
+    .step strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .step .step-desc {
+      display: block;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      line-height: 1.5;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+    }
+
+    .contact-row .label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+      padding-top: 1px;
+    }
+
+    .contact-row .val {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--obsidian);
+      text-align: right;
+      line-height: 1.5;
+      min-width: 0;
+    }
+
+    .contact-row .val small {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-top: 3px;
+      line-height: 1.5;
+    }
+
+    .val-link {
+      text-decoration: underline;
+      text-decoration-color: var(--slate);
+      text-underline-offset: 4px;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+      padding: 26px 16px 8px;
+      line-height: 1.75;
+    }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(88px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      max-width: calc(100vw - 32px);
+      background: var(--obsidian);
+      color: #FFFFFF;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--slate);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 120;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.is-show {
+      opacity: 1;
+    }
+
+    /* ---------- Sticky bottom bar ---------- */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(17, 19, 21, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-top: 1px solid var(--obsidian-line);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      z-index: 50;
+    }
+
+    .bottom-bar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* ---------- Modals ---------- */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 12, 14, 0.62);
+      z-index: 90;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      background: var(--surface);
+      width: 100%;
+      max-width: 500px;
+      border-radius: 22px;
+      padding: 20px 18px calc(20px + env(safe-area-inset-bottom));
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .modal-head h3 {
+      margin: 0;
+      font-size: 19px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--obsidian);
+      letter-spacing: -0.01em;
+    }
+
+    .close-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-strong);
+      background: var(--paper);
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .field {
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--obsidian);
+      margin-bottom: 5px;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      min-height: 48px;
+      border: 1.5px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      padding: 11px 12px;
+      font: inherit;
+      font-size: 16px;
+      background: #FFFFFF;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .field textarea {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--slate);
+    }
+
+    #smsBodyPreview {
+      background: var(--surface-soft);
+      min-height: 132px;
+      user-select: text;
+      -webkit-user-select: text;
+      font-size: 15px;
+    }
+
+    .form-hint {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin: 0 0 14px;
+      line-height: 1.55;
+    }
+
+    .form-hint strong {
+      color: var(--obsidian);
+    }
+
+    .form-error {
+      font-size: 13px;
+      color: var(--holiday-ink);
+      font-weight: 600;
+      margin: -4px 0 10px;
+      min-height: 18px;
+      line-height: 1.4;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .modal-actions .span-full {
+      grid-column: 1 / -1;
+    }
+
+    /* ---------- Wide screens ---------- */
+    @media (min-width: 760px) {
+      .hero {
+        padding: 44px 0 50px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 28px;
+        max-width: 720px;
+        margin: 0 auto;
+      }
+
+      .hero-copy {
+        text-align: center;
+      }
+
+      .cta-pair,
+      .trust-strip {
+        margin-left: auto;
+      }
+
+      .bead {
+        margin-left: 0;
+      }
+
+      .section-card {
+        padding: 28px 26px;
+      }
+
+      .section-title {
+        font-size: 24px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .selected-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .selected-bar .btn {
+        flex-shrink: 0;
+      }
+
+      .review-card {
+        flex: 0 0 300px;
+      }
+
+      .steps {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .step {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+
+      .bottom-bar-inner {
+        max-width: 560px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .brand-latin,
+      .brand-divider {
+        display: none;
+      }
+    }
+
+    @media (max-width: 340px) {
+      .status-pill {
+        padding: 0 10px;
+        font-size: 12px;
+      }
+
+      .trust-item strong {
+        font-size: 13.5px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-mark">
+        <span class="brand-ko">한끗</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-latin">HANKKEUT</span>
+      </div>
+      <a class="status-pill" id="statusPill" href="tel:01088300571" aria-label="전화 연결">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="statusText">상담 중</span>
+      </a>
+    </div>
+    <nav class="quick-nav" aria-label="섹션 바로가기">
+      <div class="quick-nav-inner">
+        <a href="#services" data-target="services">시공 분야</a>
+        <a href="#schedule" data-target="schedule">예약 문의</a>
+        <a href="#reviews" data-target="reviews">고객 후기</a>
+        <a href="#contact" data-target="contact">문의 안내</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="logo-card">
+        <img src="logo.png" alt="한끗 HANKKEUT SILICONE CAULKING 로고">
+      </div>
+      <div class="hero-copy">
+        <h1 class="hero-title">집의 수명은,<br>결국 선 하나에서 갈린다.</h1>
+        <p class="hero-sub">
+          <strong>그 한 끗 차이, 결국 한끗입니다.</strong>
+          욕실·주방·베란다·창호 내부까지, 실내 실리콘 코킹만 시공하는 한끗.
+        </p>
+        <div class="cta-pair">
+          <a class="btn btn-light" href="tel:01088300571">전화 문의</a>
+          <button type="button" class="btn btn-outline js-open-sms">문자 견적</button>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item">
+            <strong>실내 전용</strong>
+            <span>욕실·주방·창호</span>
+          </div>
+          <div class="trust-item">
+            <strong>직접 시공</strong>
+            <span>꼼꼼한 마감</span>
+          </div>
+          <div class="trust-item">
+            <strong>A/S 1년</strong>
+            <span>시공 하자 무상</span>
+          </div>
+        </div>
+        <span class="bead" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- 01 시공 분야 -->
+    <section id="services" class="section">
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title"><span class="sec-no">01</span>시공 분야</h2>
+            <p class="section-desc">실내 공간의 실리콘 코킹만 전문으로 시공합니다.</p>
+          </div>
+        </div>
+        <div class="scope-note">
+          <span class="scope-mark" aria-hidden="true"></span>
+          <p><strong>실내 전용 시공</strong> — 욕실·주방·베란다 내부·실내 창호·걸레받이·문틀까지, 모든 작업을 실내에서 진행합니다.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-item">
+            <div class="service-num">01</div>
+            <div>
+              <h3>욕실 · 주방 실리콘 코킹</h3>
+              <p>욕조·세면대·싱크볼 주변의 곰팡이와 들뜬 실리콘을 깔끔하게 제거하고, 항균 실리콘으로 다시 마감합니다.</p>
+              <div class="service-tags">
+                <span class="tag">욕조·세면대</span>
+                <span class="tag">싱크볼</span>
+                <span class="tag">곰팡이 제거</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-item">
+            <div class="service-num">02</div>
+            <div>
+              <h3>베란다 · 실내 창호</h3>
+              <p>창틀 내부와 베란다 틈새를 따라 실리콘을 채워 결로와 외풍을 막고, 깔끔한 라인으로 마감합니다.</p>
+              <div class="service-tags">
+                <span class="tag">창틀 내부</span>
+                <span class="tag">베란다 내부</span>
+                <span class="tag">외풍 차단</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-item">
+            <div class="service-num">03</div>
+            <div>
+              <h3>걸레받이 · 문틀 · 몰딩</h3>
+              <p>신축·입주 전 미세한 틈새와 몰딩, 문틀을 균일한 한 줄로 정리해 공간을 단정하게 마감합니다.</p>
+              <div class="service-tags">
+                <span class="tag">걸레받이</span>
+                <span class="tag">문틀·몰딩</span>
+                <span class="tag">입주 마감</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-item">
+            <div class="service-num">04</div>
+            <div>
+              <h3>상가 · 사무실 실내</h3>
+              <p>현장 여건에 맞는 자재 선정과 꼼꼼한 보양으로 실내 마감의 완성도를 높입니다.</p>
+              <div class="service-tags">
+                <span class="tag">상가·사무실</span>
+                <span class="tag">맞춤 견적</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 예약 가능 일정 -->
+    <section id="schedule" class="section">
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title"><span class="sec-no">02</span>예약 가능 일정</h2>
+            <p class="section-desc">가능한 날짜를 누르면 문자 문의 양식에 희망 날짜가 자동으로 들어갑니다.</p>
+          </div>
+        </div>
+
+        <div class="cal-header">
+          <button type="button" class="cal-nav-btn" id="prevMonth" aria-label="이전 달">‹</button>
+          <div class="cal-month" id="calMonthLabel"></div>
+          <button type="button" class="cal-nav-btn" id="nextMonth" aria-label="다음 달">›</button>
+        </div>
+
+        <div class="cal-weekdays" aria-hidden="true">
+          <div>월</div><div>화</div><div>수</div><div>목</div><div>금</div>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+
+        <p class="cal-note">※ 표시된 일정은 참고용이며, 실제 방문 가능 여부와 시간은 상담으로 확정됩니다.</p>
+
+        <div class="selected-bar" id="selectedBar">
+          <p id="selectedText">원하시는 날짜를 선택해 보세요.</p>
+          <button type="button" id="selectedSmsBtn" class="btn btn-dark js-open-sms">문자로 일정 문의</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 고객 후기 -->
+    <section id="reviews" class="section">
+      <div class="section-card reviews-wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title"><span class="sec-no">03</span>고객 후기</h2>
+            <p class="section-desc">시공하신 지역과 한 줄 후기를 남겨 주세요. 등록된 후기는 이 페이지에 바로 보입니다.</p>
+          </div>
+        </div>
+        <div class="review-event-box">
+          <div class="review-event-head">
+            <span class="review-event-title">포토 후기 이벤트</span>
+            <span class="review-event-pill">1만 원 페이백</span>
+          </div>
+          <ul class="review-event-list">
+            <li><strong>대상</strong> 10만 원 이상 시공 고객님</li>
+            <li><strong>조건</strong> 시공 사진 <strong>2~3장</strong>(전·후 포함) + <strong>100~150자 이상</strong> 후기</li>
+            <li><strong>참여</strong> 네이버·당근·숨고·인스타 등 후기 작성 후 문자(010-8830-0571) 인증 시 지급</li>
+          </ul>
+          <p class="review-event-note">※ 본 이벤트 참여 후기에는 소정의 혜택이 제공되었음을 투명하게 안내합니다.</p>
+        </div>
+        <div class="reviews-strip" id="reviewsStrip"></div>
+        <div class="review-actions">
+          <button type="button" class="btn btn-ghost" id="openReviewBtn">후기 남기기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 문의 안내 -->
+    <section id="contact" class="section">
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title"><span class="sec-no">04</span>문의 및 안내</h2>
+            <p class="section-desc">시공 부위 사진과 함께 문자를 보내주시면 더 빠르게 안내해 드립니다.</p>
+          </div>
+        </div>
+
+        <div class="steps" aria-label="진행 순서">
+          <div class="step">
+            <span class="step-no">1</span>
+            <div>
+              <strong>문의</strong>
+              <span class="step-desc">시공 부위 사진과 함께 전화·문자</span>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-no">2</span>
+            <div>
+              <strong>일정 · 견적</strong>
+              <span class="step-desc">현장 확인 후 일정과 견적 안내</span>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-no">3</span>
+            <div>
+              <strong>시공 · 마감</strong>
+              <span class="step-desc">시공 후 하자 1년 무상 A/S</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="label">업체명</span>
+            <span class="val">한끗 (HANKKEUT)</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">전화 · 문자</span>
+            <span class="val"><a class="val-link" href="tel:01088300571">010-8830-0571</a></span>
+          </div>
+          <div class="contact-row">
+            <span class="label">주요 업무</span>
+            <span class="val">실내 실리콘 코킹 전문 시공</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">출장 지역</span>
+            <span class="val">서울 · 경기 · 인천 · 충남</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">상담 시간</span>
+            <span class="val">09:00 ~ 20:00</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">무상 A/S</span>
+            <span class="val">시공 하자 1년 (들뜸·갈라짐·탈락)
+              <small>※ 환기 부족·습기로 인한 곰팡이·변색·생활 파손·건물 노후 제외</small>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer-note">
+      한끗 · HANKKEUT SILICONE CAULKING<br>
+      출장 지역: 서울 · 경기 · 인천 · 충남 | 상담 시간: 09:00 ~ 20:00<br>
+      전화·문자: 010-8830-0571
+    </p>
+  </main>
+
+  <!-- 후기 작성 모달 -->
+  <div class="modal-backdrop" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="reviewModalTitle">한 줄 후기 남기기</h3>
+        <button type="button" class="close-btn" id="closeReviewBtn" aria-label="닫기">✕</button>
+      </div>
+      <p class="form-hint">작성한 <strong>지역과 후기는 이 페이지에 공개</strong>됩니다. 성함·연락처는 적지 마세요. 포토 후기 이벤트는 사진과 함께 <strong>010-8830-0571</strong>로 문자 주세요.</p>
+      <form id="reviewForm" novalidate>
+        <div class="field">
+          <label for="revRegion">시공 지역 (공개)</label>
+          <input id="revRegion" type="text" placeholder="예: 경기 수원 / 서울 강남" maxlength="24" autocomplete="off" required>
+        </div>
+        <div class="field">
+          <label for="revText">한 줄 후기 (공개)</label>
+          <textarea id="revText" placeholder="시공 마감이나 상담 만족도를 편하게 적어 주세요." maxlength="200" required></textarea>
+        </div>
+        <div class="form-error" id="revError"></div>
+        <button type="submit" class="btn btn-dark" style="width: 100%;">후기 등록하기</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 문자 문의 양식 모달 -->
+  <div class="modal-backdrop" id="smsModal" role="dialog" aria-modal="true" aria-labelledby="smsModalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="smsModalTitle">문자 문의 양식</h3>
+        <button type="button" class="close-btn" id="closeSmsBtn" aria-label="닫기">✕</button>
+      </div>
+      <p class="form-hint"><strong>문자 앱 열기</strong>를 누르면 문자 앱에서 <strong>010-8830-0571</strong>로 바로 연결됩니다. 양식을 함께 보내려면 아래 내용을 길게 눌러 전체 선택한 뒤 복사해서 붙여넣어 주세요.</p>
+      <div class="field">
+        <label for="smsBodyPreview">보낼 내용 (길게 눌러 복사)</label>
+        <textarea id="smsBodyPreview" readonly></textarea>
+      </div>
+      <div class="modal-actions">
+        <a class="btn btn-dark span-full" id="smsAppBtn" href="sms:01088300571">문자 앱 열기</a>
+        <button type="button" class="btn btn-ghost" id="selectSmsBtn">양식 전체 선택</button>
+        <a class="btn btn-ghost" href="tel:01088300571">전화 걸기</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 하단 고정 CTA 바 -->
+  <div class="bottom-bar">
+    <div class="bottom-bar-inner">
+      <a class="btn btn-light" href="tel:01088300571">전화 연결</a>
+      <button type="button" class="btn btn-outline js-open-sms">문자 견적</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var KH_DOW = ['일', '월', '화', '수', '목', '금', '토'];
+      var REV_PREFIX = 'hankkeut_rev_';
+      var DATE_KEY = 'hankkeut_selected_date';
+
+      /* ---- 상담 시간 표시 (09:00 ~ 20:00) ---- */
+      var statusPill = document.getElementById('statusPill');
+      var statusText = document.getElementById('statusText');
+
+      function updateStatus() {
+        var now = new Date();
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var open = mins >= 9 * 60 && mins < 20 * 60;
+        statusPill.classList.toggle('is-open', open);
+        statusText.textContent = open ? '상담 중' : '상담 시간 외';
+        statusPill.setAttribute('aria-label', (open ? '상담 중' : '상담 시간 외') + ' · 전화 연결');
+      }
+      updateStatus();
+      setInterval(updateStatus, 60000);
+
+      /* ---- 섹션 바로가기 ---- */
+      var navLinks = document.querySelectorAll('.quick-nav a');
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          navLinks.forEach(function (l) { l.classList.remove('is-active'); });
+          link.classList.add('is-active');
+          var targetId = link.getAttribute('data-target');
+          var card = document.querySelector('#' + targetId + ' .section-card');
+          if (card) {
+            document.querySelectorAll('.section-card').forEach(function (c) { c.classList.remove('is-highlighted'); });
+            card.classList.add('is-highlighted');
+            setTimeout(function () { card.classList.remove('is-highlighted'); }, 1200);
+          }
+        });
+      });
+
+      /* ---- 토스트 ---- */
+      var toastEl = document.getElementById('toast');
+      var toastTimer;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('is-show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toastEl.classList.remove('is-show'); }, 2200);
+      }
+
+      /* ---- 예약 달력 ---- */
+      var HOLIDAYS = {
+        '2026-12-25': '성탄절',
+        '2027-01-01': '신정'
+      };
+      var CLOSED_DATES = new Set(['2026-12-28', '2026-12-29', '2027-01-04', '2027-01-08', '2027-01-14']);
+
+      var now0 = new Date();
+      var MONTHS = [0, 1].map(function (offset) {
+        var d = new Date(now0.getFullYear(), now0.getMonth() + offset, 1);
+        var y = d.getFullYear();
+        var m = d.getMonth() + 1;
+        return {
+          year: y,
+          month: m,
+          label: y + '년 ' + m + '월',
+          days: new Date(y, m, 0).getDate()
+        };
+      });
+
+      function pad(n) { return String(n).padStart(2, '0'); }
+      function dateStrOf(y, m, d) { return y + '-' + pad(m) + '-' + pad(d); }
+      function fmtKo(dateStr) {
+        var p = dateStr.split('-').map(Number);
+        var dow = new Date(p[0], p[1] - 1, p[2]).getDay();
+        return p[1] + '월 ' + p[2] + '일 (' + KH_DOW[dow] + ')';
+      }
+
+      var todayStr = dateStrOf(now0.getFullYear(), now0.getMonth() + 1, now0.getDate());
+      var monthIdx = 0;
+      var selectedDate = '';
+      try { selectedDate = sessionStorage.getItem(DATE_KEY) || ''; } catch (_) {}
+
+      var calMonthLabel = document.getElementById('calMonthLabel');
+      var calGrid = document.getElementById('calGrid');
+      var prevBtn = document.getElementById('prevMonth');
+      var nextBtn = document.getElementById('nextMonth');
+      var selectedText = document.getElementById('selectedText');
+      var selectedSmsBtn = document.getElementById('selectedSmsBtn');
+
+      function updateSelectedUI() {
+        if (selectedDate) {
+          selectedText.textContent = fmtKo(selectedDate) + ' 시공 희망일로 선택됨';
+          selectedSmsBtn.textContent = '이 날짜로 문자 문의';
+        } else {
+          selectedText.textContent = '원하시는 날짜를 선택해 보세요.';
+          selectedSmsBtn.textContent = '문자로 일정 문의';
+        }
+      }
+
+      function renderCalendar() {
+        var m = MONTHS[monthIdx];
+        calMonthLabel.textContent = m.label;
+        prevBtn.disabled = monthIdx === 0;
+        nextBtn.disabled = monthIdx === MONTHS.length - 1;
+        calGrid.innerHTML = '';
+
+        var weekdays = [];
+        for (var d = 1; d <= m.days; d++) {
+          var dow = new Date(m.year, m.month - 1, d).getDay();
+          if (dow >= 1 && dow <= 5) weekdays.push(d);
+        }
+        if (!weekdays.length) return;
+
+        var firstDow = new Date(m.year, m.month - 1, weekdays[0]).getDay();
+        for (var i = 1; i < firstDow; i++) {
+          var blank = document.createElement('div');
+          blank.className = 'cal-day is-empty';
+          calGrid.appendChild(blank);
+        }
+
+        weekdays.forEach(function (d) {
+          var ds = dateStrOf(m.year, m.month, d);
+          var holidayName = HOLIDAYS[ds];
+          var isPast = ds < todayStr;
+          var isClosed = isPast || CLOSED_DATES.has(ds);
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'cal-day';
+          btn.setAttribute('aria-label', fmtKo(ds));
+
+          var numSpan = document.createElement('span');
+          numSpan.textContent = String(d);
+          var stSpan = document.createElement('span');
+          stSpan.className = 'status';
+
+          if (holidayName) {
+            btn.classList.add('is-holiday');
+            stSpan.textContent = holidayName;
+            btn.disabled = true;
+          } else if (isClosed) {
+            btn.classList.add('is-closed');
+            stSpan.textContent = isPast ? '지남' : '마감';
+            btn.disabled = true;
+          } else {
+            btn.classList.add('is-available');
+            stSpan.textContent = '가능';
+            if (selectedDate === ds) btn.classList.add('is-selected');
+            btn.addEventListener('click', function () {
+              selectedDate = selectedDate === ds ? '' : ds;
+              try {
+                if (selectedDate) sessionStorage.setItem(DATE_KEY, selectedDate);
+                else sessionStorage.removeItem(DATE_KEY);
+              } catch (_) {}
+              if (selectedDate) showToast(fmtKo(selectedDate) + ' 선택됐어요');
+              renderCalendar();
+              updateSelectedUI();
+            });
+          }
+
+          btn.appendChild(numSpan);
+          btn.appendChild(stSpan);
+          calGrid.appendChild(btn);
+        });
+      }
+
+      prevBtn.addEventListener('click', function () {
+        if (monthIdx > 0) { monthIdx--; renderCalendar(); }
+      });
+      nextBtn.addEventListener('click', function () {
+        if (monthIdx < MONTHS.length - 1) { monthIdx++; renderCalendar(); }
+      });
+
+      renderCalendar();
+      updateSelectedUI();
+
+      /* ---- 문자 문의 모달 ---- */
+      var smsModal = document.getElementById('smsModal');
+      var smsBodyPreview = document.getElementById('smsBodyPreview');
+      var closeSmsBtn = document.getElementById('closeSmsBtn');
+      var selectSmsBtn = document.getElementById('selectSmsBtn');
+
+      function buildSmsBody(dateStr) {
+        return '[한끗 시공 문의]\n- 현장 위치:\n- 시공 부위:\n- 희망 날짜: ' + (dateStr ? fmtKo(dateStr) : '(미정)') + '\n- 참고 사항:';
+      }
+
+      function openSmsModal() {
+        smsBodyPreview.value = buildSmsBody(selectedDate);
+        smsModal.classList.add('is-open');
+      }
+      function closeSmsModal() {
+        smsModal.classList.remove('is-open');
+      }
+
+      document.querySelectorAll('.js-open-sms').forEach(function (el) {
+        el.addEventListener('click', openSmsModal);
+      });
+      closeSmsBtn.addEventListener('click', closeSmsModal);
+      smsModal.addEventListener('click', function (e) {
+        if (e.target === smsModal) closeSmsModal();
+      });
+
+      selectSmsBtn.addEventListener('click', function () {
+        smsBodyPreview.focus();
+        smsBodyPreview.select();
+        try { smsBodyPreview.setSelectionRange(0, smsBodyPreview.value.length); } catch (_) {}
+        showToast('전체 선택됐어요 · 길게 눌러 복사해 주세요');
+      });
+
+      smsBodyPreview.addEventListener('focus', function () {
+        try { smsBodyPreview.setSelectionRange(0, smsBodyPreview.value.length); } catch (_) {}
+      });
+
+      /* ---- 고객 후기 ---- */
+      var SAMPLE_NONE = []; // 실제로 등록된 후기만 보여 줍니다.
+      var reviewsStrip = document.getElementById('reviewsStrip');
+
+      function loadSavedReviews() {
+        var list = [];
+        try {
+          for (var i = 0; i < localStorage.length; i++) {
+            var k = localStorage.key(i);
+            if (k && k.indexOf(REV_PREFIX) === 0) {
+              try {
+                var obj = JSON.parse(localStorage.getItem(k));
+                if (obj && obj.region && obj.text) {
+                  list.push({ key: k, region: obj.region, text: obj.text, date: obj.date || '', ts: obj.ts || 0 });
+                }
+              } catch (_) {}
+            }
+          }
+        } catch (_) {}
+        list.sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+        return list;
+      }
+
+      function renderReviews() {
+        reviewsStrip.innerHTML = '';
+        var all = loadSavedReviews().concat(SAMPLE_NONE);
+        if (!all.length) {
+          var empty = document.createElement('div');
+          empty.className = 'review-empty';
+          empty.textContent = '아직 등록된 후기가 없습니다. 시공을 받으신 고객님이 첫 후기를 남겨 주시면 여기에 보여 드려요.';
+          reviewsStrip.appendChild(empty);
+          return;
+        }
+        all.forEach(function (r) {
+          var card = document.createElement('article');
+          card.className = 'review-card';
+
+          var text = document.createElement('p');
+          text.className = 'review-text';
+          text.textContent = r.text;
+
+          var meta = document.createElement('div');
+          meta.className = 'review-meta';
+
+          var reg = document.createElement('span');
+          reg.className = 'review-region';
+          reg.textContent = r.region;
+
+          var dt = document.createElement('span');
+          dt.textContent = r.date || '';
+
+          meta.appendChild(reg);
+          meta.appendChild(dt);
+
+          card.appendChild(text);
+          card.appendChild(meta);
+          reviewsStrip.appendChild(card);
+        });
+      }
+      renderReviews();
+
+      var reviewModal = document.getElementById('reviewModal');
+      var openReviewBtn = document.getElementById('openReviewBtn');
+      var closeReviewBtn = document.getElementById('closeReviewBtn');
+      var reviewForm = document.getElementById('reviewForm');
+      var revError = document.getElementById('revError');
+
+      function openReviewModal() {
+        revError.textContent = '';
+        reviewModal.classList.add('is-open');
+      }
+      function closeReviewModal() {
+        reviewModal.classList.remove('is-open');
+      }
+
+      openReviewBtn.addEventListener('click', openReviewModal);
+      closeReviewBtn.addEventListener('click', closeReviewModal);
+      reviewModal.addEventListener('click', function (e) {
+        if (e.target === reviewModal) closeReviewModal();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeSmsModal();
+          closeReviewModal();
+        }
+      });
+
+      reviewForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var region = document.getElementById('revRegion').value.trim();
+        var text = document.getElementById('revText').value.trim();
+
+        if (!region || !text) {
+          revError.textContent = '시공 지역과 후기를 모두 입력해 주세요.';
+          return;
+        }
+
+        var now = new Date();
+        var ts = now.getTime();
+        var dateLabel = now.getFullYear() + '.' + pad(now.getMonth() + 1) + '.' + pad(now.getDate());
+        var entry = { ts: ts, date: dateLabel, region: region, text: text };
+        try {
+          localStorage.setItem(REV_PREFIX + ts, JSON.stringify(entry));
+        } catch (_) {
+          revError.textContent = '후기를 저장하지 못했어요. 잠시 후 다시 시도해 주세요.';
+          return;
+        }
+        reviewForm.reset();
+        closeReviewModal();
+        renderReviews();
+        reviewsStrip.scrollTo({ left: 0, behavior: 'smooth' });
+        showToast('후기가 등록되었어요');
+      });
+    })();
+  </script>
+</body>
+</html>
