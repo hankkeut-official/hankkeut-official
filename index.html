@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#111315">
-  <meta name="description" content="집의 수명은, 결국 선 하나에서 갈린다. 실내 실리콘 코킹 전문 한끗 (서울·경기·인천·충남 | 상담 09:00~20:00)">
+  <meta name="description" content="집의 수명은, 결국 선 하나에서 갈린다. 실내 실리콘 코킹 전문 한끗 — 컬러 맞춤·무광 프리미엄 시공 (서울·경기·인천·충남 | 상담 09:00~20:00)">
   <title>한끗 · 실내 실리콘 코킹</title>
   <link rel="canonical" href="https://hankkeut-official.github.io/hankkeut-official/">
   <meta property="og:type" content="website">
@@ -198,9 +198,9 @@
 
     .quick-nav-inner {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       gap: 4px;
-      padding: 6px 10px;
+      padding: 6px 8px;
       max-width: 960px;
       margin: 0 auto;
     }
@@ -211,13 +211,13 @@
       justify-content: center;
       text-align: center;
       min-height: 44px;
-      padding: 4px 6px;
+      padding: 4px 2px;
       border-radius: 10px;
-      font-size: 13.5px;
+      font-size: 12.5px;
       font-weight: 600;
       color: #E7E9ED;
       line-height: 1.2;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.02em;
       transition: background 0.16s, color 0.16s;
     }
 
@@ -555,6 +555,123 @@
       background: #EBEDEF;
       color: #3F464E;
       line-height: 1.3;
+    }
+
+    /* ---------- Color options ---------- */
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .option-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 17px 16px;
+      background: var(--surface-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .option-card.is-premium {
+      background: var(--surface);
+      border-color: var(--line-strong);
+      box-shadow: 0 8px 24px rgba(17, 19, 21, 0.07);
+    }
+
+    .option-card h3 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+      color: var(--obsidian);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 8px;
+    }
+
+    .option-en {
+      font-family: var(--font-num);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--steel);
+      line-height: 1;
+    }
+
+    .option-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.58;
+      word-break: keep-all;
+    }
+
+    .option-card p strong {
+      color: var(--obsidian);
+      font-weight: 700;
+    }
+
+    .option-card .service-tags {
+      margin-top: 0;
+    }
+
+    .swatch-row {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+    }
+
+    .swatch {
+      display: block;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid rgba(17, 19, 21, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+
+    .swatch.is-clear {
+      background: repeating-linear-gradient(135deg, #E7EAED 0 4px, #FBFBFA 4px 8px);
+    }
+
+    .option-card .swatch-list {
+      margin: -4px 0 0;
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+
+    .option-card .option-price {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--line-strong);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--slate);
+      line-height: 1.45;
+    }
+
+    .option-note {
+      margin: 14px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .option-note strong {
+      color: var(--obsidian);
+      font-weight: 700;
+    }
+
+    .option-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 14px;
     }
 
     /* ---------- Calendar ---------- */
@@ -1158,6 +1275,23 @@
         grid-template-columns: 1fr 1fr;
       }
 
+      .quick-nav-inner {
+        padding: 6px 10px;
+      }
+
+      .quick-nav a {
+        font-size: 13.5px;
+      }
+
+      .options-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .option-actions {
+        grid-template-columns: auto auto;
+        justify-content: end;
+      }
+
       .selected-bar {
         flex-direction: row;
         align-items: center;
@@ -1199,6 +1333,11 @@
         font-size: 12px;
       }
 
+      .quick-nav a {
+        font-size: 11.5px;
+        letter-spacing: -0.03em;
+      }
+
       .trust-item strong {
         font-size: 13.5px;
       }
@@ -1231,6 +1370,7 @@
     <nav class="quick-nav" aria-label="섹션 바로가기">
       <div class="quick-nav-inner">
         <a href="#services" data-target="services">시공 분야</a>
+        <a href="#color" data-target="color">컬러 맞춤</a>
         <a href="#schedule" data-target="schedule">예약 문의</a>
         <a href="#reviews" data-target="reviews">고객 후기</a>
         <a href="#contact" data-target="contact">문의 안내</a>
@@ -1338,12 +1478,82 @@
       </div>
     </section>
 
-    <!-- 02 예약 가능 일정 -->
+    <!-- 02 컬러 맞춤 시공 -->
+    <section id="color" class="section">
+      <div class="section-card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title"><span class="sec-no">02</span>컬러 맞춤 시공</h2>
+            <p class="section-desc">타일·상판·줄눈·가구의 톤에 맞춰, 실리콘 경계가 거의 보이지 않는 마감을 선택하실 수 있습니다.</p>
+          </div>
+        </div>
+        <div class="scope-note">
+          <span class="scope-mark" aria-hidden="true"></span>
+          <p><strong>기본 백색·반투명 대신, 공간의 색에 맞춘 선</strong> — 타일·상판·줄눈·가구 톤에 딱 맞는 14색 컬러 실리콘과 무광(MATT) 라인으로 마감합니다.</p>
+        </div>
+        <div class="options-grid">
+          <article class="option-card">
+            <h3>기본 시공 <span class="option-en">STANDARD</span></h3>
+            <p>백색·반투명·회색 등 기본 실리콘으로 욕실·주방·창호 내부를 깔끔하게 마감합니다.</p>
+            <div class="service-tags">
+              <span class="tag">백색</span>
+              <span class="tag">반투명</span>
+              <span class="tag">회색</span>
+            </div>
+            <p class="option-price">견적 상담 시 옵션 안내</p>
+          </article>
+          <article class="option-card is-premium">
+            <h3>컬러 맞춤 프리미엄 <span class="option-en">COLOR MATCH</span></h3>
+            <p>타일·상판·줄눈·가구 톤에 딱 맞는 <strong>14색 컬러 실리콘(유광)</strong>으로, 경계가 거의 보이지 않는 마감을 만듭니다.</p>
+            <div class="swatch-row" aria-hidden="true">
+              <span class="swatch is-clear" title="반투명"></span>
+              <span class="swatch" style="background:#F4F2ED" title="백색"></span>
+              <span class="swatch" style="background:#EFE3C8" title="바닐라"></span>
+              <span class="swatch" style="background:#E9E1D0" title="아이보리"></span>
+              <span class="swatch" style="background:#D7C4A6" title="베이지"></span>
+              <span class="swatch" style="background:#C8B48C" title="밤부"></span>
+              <span class="swatch" style="background:#C9CBCB" title="라이트그레이"></span>
+              <span class="swatch" style="background:#A6A8AA" title="그레이"></span>
+              <span class="swatch" style="background:#9A968F" title="시멘트"></span>
+              <span class="swatch" style="background:#6E7174" title="다크그레이"></span>
+              <span class="swatch" style="background:#7B5A4A" title="볼케이노"></span>
+              <span class="swatch" style="background:#8A6A55" title="코코아"></span>
+              <span class="swatch" style="background:#5A4738" title="다크코코아"></span>
+              <span class="swatch" style="background:#26282A" title="블랙"></span>
+            </div>
+            <p class="swatch-list">반투명·백색 포함 14색 — 바닐라·아이보리·베이지·밤부·라이트그레이·그레이·시멘트·다크그레이·볼케이노·코코아·다크코코아·블랙</p>
+            <div class="service-tags">
+              <span class="tag">아덱스 SN+ 유광 14색</span>
+              <span class="tag">아덱스 FG4 줄눈 컬러 매칭</span>
+            </div>
+            <p class="option-price">현장 사진 확인 후 맞춤 안내</p>
+          </article>
+          <article class="option-card is-premium">
+            <h3>무광 프리미엄 <span class="option-en">MATTE FINISH</span></h3>
+            <p>반짝임 없는 매트 마감으로, 무광 포세린 타일이나 졸리컷 욕실 인테리어에 자연스럽게 어울립니다. <strong>SN+ MATT</strong> 무광 라인 6색(백색·회벽백색·아이보리·베이지·연회색·회색).</p>
+            <div class="service-tags">
+              <span class="tag">무광 포세린 타일</span>
+              <span class="tag">졸리컷 욕실</span>
+              <span class="tag">SN+ MATT 무광 6색</span>
+              <span class="tag">반짝임 없는 매트 마감</span>
+            </div>
+            <p class="option-price">현장 사진 확인 후 맞춤 안내</p>
+          </article>
+        </div>
+        <p class="option-note">※ 컬러는 실제 시공 전 <strong>현장 조명 아래에서 확인</strong>한 뒤 선택하시며, 화면에서 보는 색과 실제 실리콘 색은 다르게 보일 수 있습니다. 가격과 적용 범위는 현장 사진 확인 후 맞춤 안내해 드립니다.</p>
+        <div class="option-actions">
+          <button type="button" class="btn btn-dark js-open-sms">타일·줄눈 색상 사진으로 문의</button>
+          <a class="btn btn-ghost" href="tel:01088300571">전화 상담</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 예약 가능 일정 -->
     <section id="schedule" class="section">
       <div class="section-card">
         <div class="section-head">
           <div>
-            <h2 class="section-title"><span class="sec-no">02</span>예약 가능 일정</h2>
+            <h2 class="section-title"><span class="sec-no">03</span>예약 가능 일정</h2>
             <p class="section-desc">가능한 날짜를 누르면 문자 문의 양식에 희망 날짜가 자동으로 들어갑니다.</p>
           </div>
         </div>
@@ -1368,12 +1578,12 @@
       </div>
     </section>
 
-    <!-- 03 고객 후기 -->
+    <!-- 04 고객 후기 -->
     <section id="reviews" class="section">
       <div class="section-card reviews-wrap">
         <div class="section-head">
           <div>
-            <h2 class="section-title"><span class="sec-no">03</span>고객 후기</h2>
+            <h2 class="section-title"><span class="sec-no">04</span>고객 후기</h2>
             <p class="section-desc">시공하신 지역과 한 줄 후기를 남겨 주세요. 등록된 후기는 이 페이지에 바로 보입니다.</p>
           </div>
         </div>
@@ -1396,13 +1606,13 @@
       </div>
     </section>
 
-    <!-- 04 문의 안내 -->
+    <!-- 05 문의 안내 -->
     <section id="contact" class="section">
       <div class="section-card">
         <div class="section-head">
           <div>
-            <h2 class="section-title"><span class="sec-no">04</span>문의 및 안내</h2>
-            <p class="section-desc">시공 부위 사진과 함께 문자를 보내주시면 더 빠르게 안내해 드립니다.</p>
+            <h2 class="section-title"><span class="sec-no">05</span>문의 및 안내</h2>
+            <p class="section-desc">시공 부위 사진과 함께, 원하시는 타일·줄눈 색상 사진을 보내주시면 컬러 맞춤 옵션까지 안내해 드립니다.</p>
           </div>
         </div>
 
@@ -1411,7 +1621,7 @@
             <span class="step-no">1</span>
             <div>
               <strong>문의</strong>
-              <span class="step-desc">시공 부위 사진과 함께 전화·문자</span>
+              <span class="step-desc">시공 부위·타일 색상 사진과 함께 전화·문자</span>
             </div>
           </div>
           <div class="step">
@@ -1442,6 +1652,12 @@
           <div class="contact-row">
             <span class="label">주요 업무</span>
             <span class="val">실내 실리콘 코킹 전문 시공</span>
+          </div>
+          <div class="contact-row">
+            <span class="label">시공 옵션</span>
+            <span class="val">기본 · 컬러 맞춤 프리미엄 · 무광 프리미엄
+              <small>옵션별 비용은 현장 사진 확인 후 맞춤 안내</small>
+            </span>
           </div>
           <div class="contact-row">
             <span class="label">출장 지역</span>
@@ -1702,7 +1918,7 @@
       var selectSmsBtn = document.getElementById('selectSmsBtn');
 
       function buildSmsBody(dateStr) {
-        return '[한끗 시공 문의]\n- 현장 위치:\n- 시공 부위:\n- 희망 날짜: ' + (dateStr ? fmtKo(dateStr) : '(미정)') + '\n- 참고 사항:';
+        return '[한끗 시공 문의]\n- 현장 위치:\n- 시공 부위:\n- 컬러 옵션: (기본 / 컬러 맞춤 / 무광)\n- 희망 날짜: ' + (dateStr ? fmtKo(dateStr) : '(미정)') + '\n- 참고 사항:';
       }
 
       function openSmsModal() {
